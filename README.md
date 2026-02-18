@@ -14,7 +14,7 @@ I am a **5th-year PhD candidate in Biomedical Engineering at Columbia University
 
 ### 🛠️ Technical Toolkit
 
-* [cite_start]**Programming**: Python, C++, R, Bash.
-* [cite_start]**ML Frameworks**: PyTorch, Pyro, PyTorch Geometric.
-* [cite_start]**Bio-Imaging Tools**: Cellpose, QuPath, Slurm.
-* [cite_start]**Cloud & Computing**: Google Cloud, AWS,  Nextflow.
+* **Programming**: Python, C++, R, Bash.
+* **ML Frameworks**: PyTorch, Pyro, PyTorch Geometric.
+* **Bio-Imaging Tools**: Cellpose, QuPath, Slurm.
+* **Cloud & Computing**: Google Cloud, AWS, Nextflow.
